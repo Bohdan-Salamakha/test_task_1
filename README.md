@@ -11,3 +11,5 @@ b. Get a list of all clients (Use fromUpdateTime and toUpdateTime filters if nec
 c. Leverage Django ORM to save the clients into a database (the database for now should be sqlite, but it should be easy to switch to any other). Create the necessary db schemas so that all fields can be saved
 2- Run the above “Fetch” at time intervals specified in the configuration.
 Preferences (lack of observing these preferences will not disqualify you, yet, adherence will gain you extra points): use poetry, follow PEP and use typehings.
+
+Roflan Karlan!
